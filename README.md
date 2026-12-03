@@ -1,5 +1,5 @@
-## hey! 👋 
+## hello! 👋 
 
 i'm tanishq, a senior cs student @ ubc! 
 
-i like math and cs
+i <3 cs
